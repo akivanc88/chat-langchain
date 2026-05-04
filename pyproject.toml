@@ -18,7 +18,7 @@ lxml = "^4.9.3"
 langserve = {extras = ["server"], version = "^0.0.39"}
 voyageai = "^0.1.4"
 anthropic = "^0.10.0"
-pillow = "^10.2.0"
+pillow = ">=10.2,<13.0"
 tiktoken = "^0.5.2"
 langchain-community = "^0.0.14"
 langchain-openai = "^0.0.3"
